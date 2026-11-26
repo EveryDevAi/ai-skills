@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">AI Skills by EveryDev.ai</title>
+  <desc id="desc">Black banner with bold white AI Skills lettering, an orange accent, and the EveryDev robot in a code-inspired frame.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffad52"/>
+      <stop offset="1" stop-color="#ff6500"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#fff" opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="400" rx="24" fill="#080808"/>
+  <rect x="1" y="1" width="1278" height="398" rx="23" fill="none" stroke="#292929" stroke-width="2"/>
+  <rect x="790" y="24" width="466" height="352" rx="16" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="78" y="78" fill="#ff8734" font-size="19" font-weight="700" letter-spacing="4">EVERYDEV.AI</text>
+    <text x="74" y="224" font-size="126" font-weight="800" letter-spacing="-6" fill="#fff">AI <tspan fill="#ff8734">Skills</tspan></text>
+    <text x="80" y="283" font-size="27" fill="#c9c9c9">Practical skills for you and your coding agents.</text>
+    <rect x="80" y="319" width="163" height="5" rx="2.5" fill="#ff8734"/>
+    <text x="80" y="359" font-size="17" fill="#a0a0a0" font-weight="700" letter-spacing="2">OPEN SOURCE  /  MIT</text>
+  </g>
+  <g transform="translate(1008 198)">
+    <rect x="-130" y="-120" width="260" height="240" rx="38" fill="#141414" stroke="#402417" stroke-width="2" transform="rotate(-9)"/>
+    <rect x="-125" y="-120" width="250" height="240" rx="36" fill="#0e0e0e" stroke="url(#accent)" stroke-width="3"/>
+    <path d="M-81 -91 H-101 V-71 M81 -91 H101 V-71 M-81 91 H-101 V71 M81 91 H101 V71" stroke="#ff8734" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="rotate(-7)">
+      <path d="M0 -52 V-75" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+      <circle cy="-83" r="9" fill="#101010" stroke="#fff" stroke-width="6"/>
+      <rect x="-70" y="-48" width="140" height="92" rx="30" fill="#fff"/>
+      <rect x="-58" y="-36" width="116" height="68" rx="23" fill="#101010"/>
+      <rect x="-83" y="-20" width="12" height="37" rx="6" fill="#fff"/>
+      <rect x="71" y="-20" width="12" height="37" rx="6" fill="#fff"/>
+      <rect x="-27" y="-17" width="13" height="28" rx="6.5" fill="#fff"/>
+      <rect x="14" y="-17" width="13" height="28" rx="6.5" fill="#fff"/>
+      <path d="M-86 -67 l-14 -10 M-75 -80 l-5 -15 M-101 -50 l-17 -2" stroke="#ff8734" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <path d="M-30 74 l-9 8 9 8 M30 74 l9 8 -9 8 M9 69 l-18 26" fill="none" stroke="#ff8734" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
