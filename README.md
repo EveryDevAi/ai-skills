@@ -1,33 +1,39 @@
-# AI Skills
+[![AI Skills by EveryDev.ai — practical skills for you and your coding agents](assets/banner.svg)](https://www.everydev.ai/)
 
-Open-source AI agent skills for developers, maintained by [EveryDev.ai](https://www.everydev.ai/).
+Open-source skills for developers who work with AI.
 
 ## Skills
 
-| Skill | What it does |
+| Skill | Description |
 | --- | --- |
-| [learn-with-me](skills/learn-with-me/SKILL.md) | Turns your coding agent into a tutor while you work on a real engineering problem. |
+| [learn-with-me](skills/learn-with-me/SKILL.md) | Learn by working through real coding problems with your agent as a tutor. |
 
 ## Install
 
-```sh
+```bash
+npx skills add EveryDevAi/ai-skills
+```
+
+To install just one skill:
+
+```bash
 npx skills add EveryDevAi/ai-skills --skill learn-with-me
 ```
 
-You can also copy the skill directory into your agent's supported skills directory. See the [Agent Skills specification](https://agentskills.io/specification).
+You can also copy the skill folder into your agent's skills directory.
 
-## Use
+## Try it
 
-Ask your agent to use `learn-with-me`, or use `/learn-with-me` if your agent supports skill slash commands.
+Ask your agent to use `learn-with-me`, or run `/learn-with-me` in agents that support skill commands.
 
-- **Quick:** A short concept walkthrough (about 10 minutes).
-- **Practice:** Work through a real problem (about 45 minutes; default).
-- **Deep:** Explore a topic from first principles at your own pace.
+> Help me understand why this React component renders twice. Don't fix it for me yet.
 
-Example: "Use learn-with-me in practice mode to help me understand why this React component renders twice."
+Choose **quick** for a short walkthrough, **practice** for a 45-minute exercise, or **deep** to explore from first principles.
 
-No scripts, services, or extra API keys are required by the skill. Your agent and optional tools may have their own costs.
+No additional API keys or services required. Your agent may have its own usage costs.
 
-## License
+## About
 
-[MIT](LICENSE).
+Built by [EveryDev.ai](https://www.everydev.ai/) — a place to discover, compare, and share AI developer tools.
+
+Contributions are welcome. [MIT licensed](LICENSE).
